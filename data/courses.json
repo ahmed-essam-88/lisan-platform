@@ -1,0 +1,368 @@
+[
+  {
+    "slug": "spoken-arabic",
+    "category": "language",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "Egyptian Arabic for everyday",
+      "desc": "Order food, ask directions, make small talk.",
+      "long": "Order food, ask directions, make small talk."
+    },
+    "ar": {
+      "title": "مصري لكل يوم",
+      "desc": "اطلب أكل، اسأل عن الطريق، واتكلم في الكلام العادي.",
+      "long": "اطلب أكل، اسأل عن الطريق، واتكلم في الكلام العادي."
+    },
+    "lessons": [
+      {
+        "slug": "greetings",
+        "minutes": 10,
+        "en": {
+          "title": "Greetings that fit the hour",
+          "body": "صباح الخير until noon, مساء الخير after. Say the reply back; a one word answer sounds cold."
+        },
+        "ar": {
+          "title": "تحيات على حسب الوقت",
+          "body": "صباح الخير لحد الضهر، مساء الخير بعده. رد التحية؛ رد بكلمة واحدة بيبان بارد."
+        }
+      },
+      {
+        "slug": "market",
+        "minutes": 12,
+        "en": {
+          "title": "Buying in the market",
+          "body": "Ask بكم ده first, then say غالي شوية and wait. Numbers from واحد to عشرة cover most prices."
+        },
+        "ar": {
+          "title": "الشرا من السوق",
+          "body": "اسأل بكم ده الأول، وبعدين قول غالي شوية واستنى. الأرقام من واحد لعشرة تكفي أغلب الأسعار."
+        }
+      },
+      {
+        "slug": "directions",
+        "minutes": 11,
+        "en": {
+          "title": "Asking the way",
+          "body": "فين plus the place. Repeat the answer back so you confirm you understood."
+        },
+        "ar": {
+          "title": "تسأل عن الطريق",
+          "body": "فين plus المكان. كرر الإجابة عشان تتأكد إنك فهمت."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "english-tenses",
+    "category": "language",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "English tenses that matter",
+      "desc": "Four tenses cover most real conversation.",
+      "long": "Four tenses cover most real conversation."
+    },
+    "ar": {
+      "title": "الأزمنة الإنجليزية المهمة",
+      "desc": "أربع أزمنة تغطي أغلب الكلام الحقيقي.",
+      "long": "أربع أزمنة تغطي أغلب الكلام الحقيقي."
+    },
+    "lessons": [
+      {
+        "slug": "present",
+        "minutes": 11,
+        "en": {
+          "title": "Present simple vs continuous",
+          "body": "I work here is the job. I am working here is this week. Pick by whether it ends."
+        },
+        "ar": {
+          "title": "الحاضر البسيط والمستمر",
+          "body": "I work here هي الوظيفة. I am working here الأسبوع ده. اختار على حسب بينتهي ولا لأ."
+        }
+      },
+      {
+        "slug": "past",
+        "minutes": 12,
+        "en": {
+          "title": "Past simple first",
+          "body": "Learn past simple before past perfect. One finished action, one time word."
+        },
+        "ar": {
+          "title": "الماضي البسيط الأول",
+          "body": "اتعلم الماضي البسيط قبل التام. حدث خلص ووقت واحد."
+        }
+      },
+      {
+        "slug": "future",
+        "minutes": 10,
+        "en": {
+          "title": "Talking about next week",
+          "body": "Going to for a plan, will for a decision made now."
+        },
+        "ar": {
+          "title": "الكلام عن الأسبوع الجاي",
+          "body": "Going to لخطة، وwill لقرار اتاخد دلوقتي."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "french-basics",
+    "category": "language",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "French from zero",
+      "desc": "Pronunciation, greetings, and the first 300 words.",
+      "long": "Pronunciation, greetings, and the first 300 words."
+    },
+    "ar": {
+      "title": "فرنساوي من الصفر",
+      "desc": "النطق والتحيات وأول ٣٠٠ كلمة.",
+      "long": "النطق والتحيات وأول ٣٠٠ كلمة."
+    },
+    "lessons": [
+      {
+        "slug": "sounds",
+        "minutes": 12,
+        "en": {
+          "title": "Sounds before words",
+          "body": "Nasal vowels and silent endings first. French spelling lies less once the endings are quiet."
+        },
+        "ar": {
+          "title": "الأصوات قبل الكلمات",
+          "body": "الحروف الأنفية والنهايات الساكتة الأول."
+        }
+      },
+      {
+        "slug": "greetings",
+        "minutes": 10,
+        "en": {
+          "title": "Bonjour and the rest",
+          "body": "Bonjour before six, bonsoir after. Tu with friends, vous with everyone else until invited."
+        },
+        "ar": {
+          "title": "Bonjour والباقي",
+          "body": "Bonjour قبل ستة، bonsoir بعدها. Tu مع الأصحاب، وvous مع أي حد تاني."
+        }
+      },
+      {
+        "slug": "numbers",
+        "minutes": 11,
+        "en": {
+          "title": "Numbers and prices",
+          "body": "Learn to sixty properly; everything above builds on it."
+        },
+        "ar": {
+          "title": "الأرقام والأسعار",
+          "body": "اتعلم لحد ستين كويس؛ اللي فوقها مبني عليها."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "ielts-speaking",
+    "category": "language",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "IELTS speaking part two",
+      "desc": "Two minutes alone with a cue card, planned in one.",
+      "long": "Two minutes alone with a cue card, planned in one."
+    },
+    "ar": {
+      "title": "IELTS سبيكنج الجزء التاني",
+      "desc": "دقيقتين لوحدك مع كارت، وخطة في دقيقة.",
+      "long": "دقيقتين لوحدك مع كارت، وخطة في دقيقة."
+    },
+    "lessons": [
+      {
+        "slug": "structure",
+        "minutes": 12,
+        "en": {
+          "title": "A four line plan",
+          "body": "Where, who, what happened, how you felt. Four lines fill two minutes."
+        },
+        "ar": {
+          "title": "خطة أربع سطور",
+          "body": "فين، مين، حصل إيه، حسيت بإيه. أربع سطور تملأ دقيقتين."
+        }
+      },
+      {
+        "slug": "fillers",
+        "minutes": 9,
+        "en": {
+          "title": "Buying time without um",
+          "body": "Well, actually, that is a good question. One phrase per pause, not per sentence."
+        },
+        "ar": {
+          "title": "تكسب وقت بدون um",
+          "body": "Well, actually, that is a good question. عبارة لكل وقفة مش لكل جملة."
+        }
+      },
+      {
+        "slug": "fluency",
+        "minutes": 13,
+        "en": {
+          "title": "Fluency beats vocabulary",
+          "body": "A simple sentence said without stopping scores higher than a perfect one said twice."
+        },
+        "ar": {
+          "title": "الطلاقة أهم من المفردات",
+          "body": "جملة بسيطة من غير توقف أعلى من جملة مثالية تتقال مرتين."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "german-cases",
+    "category": "language",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "German cases without tears",
+      "desc": "Nominative, accusative, dative, and when each shows up.",
+      "long": "Nominative, accusative, dative, and when each shows up."
+    },
+    "ar": {
+      "title": "الحالات الألمانية بدون دموع",
+      "desc": "الرفع والنصب والجر وامتى كل واحدة تظهر.",
+      "long": "الرفع والنصب والجر وامتى كل واحدة تظهر."
+    },
+    "lessons": [
+      {
+        "slug": "nominative",
+        "minutes": 11,
+        "en": {
+          "title": "Start with the subject",
+          "body": "Der, die, das for whoever does the action. Learn the noun with its article from day one."
+        },
+        "ar": {
+          "title": "ابدأ بالفاعل",
+          "body": "Der, die, das للفاعل. اتعلم الاسم مع أداته من أول يوم."
+        }
+      },
+      {
+        "slug": "accusative",
+        "minutes": 12,
+        "en": {
+          "title": "The direct object",
+          "body": "Only the masculine changes: der becomes den. That is the whole rule for most sentences."
+        },
+        "ar": {
+          "title": "المفعول به",
+          "body": "المذكر بس بيتغير: der يبقى den. ده كل القاعدة في أغلب الجمل."
+        }
+      },
+      {
+        "slug": "dative",
+        "minutes": 12,
+        "en": {
+          "title": "Prepositions that force it",
+          "body": "Mit, nach, bei, seit, von, zu always take dative. Learn them as one list."
+        },
+        "ar": {
+          "title": "حروف تجر معاها",
+          "body": "Mit, nach, bei, seit, von, zu دايمًا معاها dative."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "arabic-spelling",
+    "category": "language",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "الإملاء العربي ببساطة",
+      "desc": "Hamza, ta marbuta and the letters people mix.",
+      "long": "Hamza, ta marbuta and the letters people mix."
+    },
+    "ar": {
+      "title": "Arabic spelling, plainly",
+      "desc": "الهمزة والتاء المربوطة والحروف اللي بتتلخبط.",
+      "long": "الهمزة والتاء المربوطة والحروف اللي بتتلخبط."
+    },
+    "lessons": [
+      {
+        "slug": "hamza",
+        "minutes": 12,
+        "en": {
+          "title": "همزة القطع والوصل",
+          "body": "اقرأ الكلمة في جملة: لو ظهرت الهمزة في النطق فهي قطع، ولو اختفت فهي وصل."
+        },
+        "ar": {
+          "title": "همزة القطع والوصل",
+          "body": "اقرا الكلمة في جملة: لو ظهرت الهمزة في النطق فهي قطع، ولو اختفت فهي وصل."
+        }
+      },
+      {
+        "slug": "tamarbuta",
+        "minutes": 11,
+        "en": {
+          "title": "التاء المربوطة والهاء",
+          "body": "التاء المربوطة تبقى تاء في الوقف، والهاء تفضل هاء. جرّب الكلمة في آخر الجملة."
+        },
+        "ar": {
+          "title": "التاء المربوطة والهاء",
+          "body": "التاء المربوطة تبقى تاء في الوقف، والهاء تفضل هاء."
+        }
+      },
+      {
+        "slug": "alif",
+        "minutes": 10,
+        "en": {
+          "title": "الألف اللينة",
+          "body": "اكتبها ألف ممدودة إلا في الأسماء الأعجمية والأفعال الثلاثية."
+        },
+        "ar": {
+          "title": "الألف اللينة",
+          "body": "اكتبها ألف ممدودة إلا في الأسماء الأعجمية والأفعال الثلاثية."
+        }
+      }
+    ]
+  }
+]
